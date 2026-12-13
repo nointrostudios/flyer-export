@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Animated test flyer</title>
+<style>
+  body { margin: 0; }
+  #flyer { width: 320px; height: 320px; background: #000; position: relative; }
+  #dot { position: absolute; left: 0; top: 140px; width: 40px; height: 40px; background: #ffffff;
+    animation: slide 2s linear infinite; }
+  @keyframes slide { from { transform: translateX(0); } to { transform: translateX(280px); } }
+</style>
+</head>
+<body>
+  <div id="flyer"><div id="dot"></div></div>
+</body>
+</html>

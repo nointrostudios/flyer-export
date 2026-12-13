@@ -1,0 +1,62 @@
+{
+  "name": "flyer-export",
+  "version": "0.1.0",
+  "description": "Turn any HTML flyer into Story, post and print-ready PNG, JPG, PDF and MP4 files with one command.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "flyer-export": "bin/flyer-export.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "test:unit": "SKIP_BROWSER_TESTS=1 node --test",
+    "examples": "node examples/export-flyer-kit.js"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "puppeteer": "^26.1.0"
+  },
+  "optionalDependencies": {
+    "ffmpeg-static": "^5.3.0"
+  },
+  "keywords": [
+    "flyer",
+    "poster",
+    "html",
+    "svg",
+    "export",
+    "png",
+    "pdf",
+    "mp4",
+    "instagram",
+    "stories",
+    "social media",
+    "print",
+    "bleed",
+    "design",
+    "cli"
+  ],
+  "author": "No Intro Studios (https://nointrostudios.art)",
+  "license": "MIT",
+  "homepage": "https://github.com/nointrostudios/flyer-export#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nointrostudios/flyer-export.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nointrostudios/flyer-export/issues"
+  }
+}
